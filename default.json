@@ -3,8 +3,6 @@
   "extends": [
     "config:best-practices",
     ":timezone(Asia/Tokyo)",
-    "group:definitelyTyped",
-    "helpers:disableTypesNodeMajor",
     "helpers:pinGitHubActionDigestsToSemver"
   ],
   "ignorePresets": [":dependencyDashboard", ":pinDevDependencies"],
