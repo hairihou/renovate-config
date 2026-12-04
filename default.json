@@ -7,12 +7,6 @@
     "security:minimumReleaseAgePypi"
   ],
   "ignorePresets": [":dependencyDashboard", ":pinDevDependencies"],
-  "draftPR": true,
-  "lockFileMaintenance": {
-    "schedule": ["on the first day of the month"]
-  },
-  "rangeStrategy": "bump",
-  "postUpdateOptions": ["gomodTidy"],
   "customManagers": [
     {
       "customType": "regex",
@@ -28,6 +22,12 @@
       "autoReplaceStringTemplate": "github.com/jdx/hk/releases/download/v{{{newValue}}}/hk@{{{newValue}}}#"
     }
   ],
+  "rangeStrategy": "bump",
+  "postUpdateOptions": ["gomodTidy"],
+  "lockFileMaintenance": {
+    "schedule": ["on the first day of the month"]
+  },
+  "draftPR": true,
   "packageRules": [
     {
       "groupName": "linters",
