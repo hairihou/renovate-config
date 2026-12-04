@@ -9,8 +9,8 @@
   "ignorePresets": [":dependencyDashboard", ":pinDevDependencies"],
   "customManagers": [
     {
-      "customType": "regex",
       "description": "Update hk version in hk.pkl amends/import package URLs",
+      "customType": "regex",
       "managerFilePatterns": ["/(^|/)hk\\.pkl$/"],
       "matchStrings": [
         "github\\.com/jdx/hk/releases/download/v(?<currentValue>\\d+\\.\\d+\\.\\d+)/hk@\\d+\\.\\d+\\.\\d+#"
@@ -30,16 +30,15 @@
   "draftPR": true,
   "packageRules": [
     {
-      "groupName": "linters",
       "extends": ["packages:linters"],
-      "matchPackageNames": ["globals", "oxfmt"]
+      "matchPackageNames": ["globals", "oxfmt"],
+      "groupName": "linters"
     },
     {
       "matchDatasources": ["go"],
       "minimumReleaseAge": "3 days"
     },
     {
-      "groupName": "hk",
       "matchDepNames": ["hk"],
       "minimumReleaseAge": "1 day"
     },
