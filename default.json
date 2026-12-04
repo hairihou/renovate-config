@@ -3,7 +3,8 @@
   "extends": [
     "config:best-practices",
     ":timezone(Asia/Tokyo)",
-    "helpers:pinGitHubActionDigestsToSemver"
+    "helpers:pinGitHubActionDigestsToSemver",
+    "security:minimumReleaseAgePypi"
   ],
   "ignorePresets": [":dependencyDashboard", ":pinDevDependencies"],
   "draftPR": true,
@@ -11,6 +12,7 @@
     "schedule": ["on the first day of the month"]
   },
   "rangeStrategy": "bump",
+  "postUpdateOptions": ["gomodTidy"],
   "customManagers": [
     {
       "customType": "regex",
@@ -31,6 +33,10 @@
       "groupName": "linters",
       "extends": ["packages:linters"],
       "matchPackageNames": ["globals", "oxfmt"]
+    },
+    {
+      "matchDatasources": ["go"],
+      "minimumReleaseAge": "3 days"
     },
     {
       "groupName": "hk",
