@@ -9,12 +9,12 @@
   },
   "devDependencies": {
     "oxfmt": "^0.81.0",
-    "renovate": "^45.15.3"
+    "renovate": "^45.16.1"
   },
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.14.0",
+      "version": "26.15.0",
       "onFail": "download"
     }
   }
