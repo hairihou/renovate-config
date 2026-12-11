@@ -8,8 +8,8 @@
     "lint": "renovate-config-validator --strict $(find . -maxdepth 1 -name '*.json' -not -name '.oxfmtrc.json' -not -name 'package.json')"
   },
   "devDependencies": {
-    "oxfmt": "^0.81.0",
-    "renovate": "^45.16.1"
+    "oxfmt": "^0.82.0",
+    "renovate": "^45.20.1"
   },
   "devEngines": {
     "runtime": {
