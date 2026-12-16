@@ -9,7 +9,7 @@
   },
   "devDependencies": {
     "oxfmt": "^0.82.0",
-    "renovate": "^45.25.3"
+    "renovate": "^45.32.2"
   },
   "devEngines": {
     "runtime": {
