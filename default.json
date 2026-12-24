@@ -7,21 +7,6 @@
     "security:minimumReleaseAgePypi"
   ],
   "ignorePresets": [":dependencyDashboard", ":pinDevDependencies"],
-  "customManagers": [
-    {
-      "description": "Update hk version in hk.pkl amends/import package URLs",
-      "customType": "regex",
-      "managerFilePatterns": ["/(^|/)hk\\.pkl$/"],
-      "matchStrings": [
-        "github\\.com/jdx/hk/releases/download/v(?<currentValue>\\d+\\.\\d+\\.\\d+)/hk@\\d+\\.\\d+\\.\\d+#"
-      ],
-      "depNameTemplate": "hk",
-      "packageNameTemplate": "jdx/hk",
-      "datasourceTemplate": "github-releases",
-      "extractVersionTemplate": "^v(?<version>.+)$",
-      "autoReplaceStringTemplate": "github.com/jdx/hk/releases/download/v{{{newValue}}}/hk@{{{newValue}}}#"
-    }
-  ],
   "rangeStrategy": "bump",
   "postUpdateOptions": ["gomodTidy"],
   "lockFileMaintenance": {
@@ -37,10 +22,6 @@
     {
       "matchDatasources": ["go"],
       "minimumReleaseAge": "3 days"
-    },
-    {
-      "matchDepNames": ["hk"],
-      "minimumReleaseAge": "1 day"
     },
     {
       "matchManagers": ["mise"],
