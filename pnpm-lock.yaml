@@ -15,7 +15,7 @@ importers:
         specifier: ^0.84.0
         version: 0.84.0
       renovate:
-        specifier: ^45.47.1
+        specifier: ^45.49.12
         version: 45.49.12(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
